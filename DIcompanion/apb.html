@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    
+    <title>Appendix B. Color Characteristics of Scanners and Recorders</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="apa.html" title="Appendix A. File Formats"/>
+    <link rel="next" href="apc.html" title="Appendix C. "/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="apa.html">Prev</a> </td>
+          <th width="60%" align="center"> </th>
+          <td width="20%" align="right"> <a accesskey="n" href="apc.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="appendix" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="response"></a>Appendix B. Color Characteristics of Scanners and Recorders</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597876"></a>B.1. Spectral Response</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="printdens"></a>
+              <p class="title">
+                <b>Figure B.1. Status M and Printing Density.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="printdens.html" class="figure"><img src="proxy/printdens.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The figure shows the spectral response of ISO
+            Status M (solid lines) and of SMPTE Printing Density (dashed
+            lines). For comparison the spectral densities of the dyes in a
+            camera negative are displayed as gray lines.</p>
+                </div>
+              </div>
+            
+          </div></div><p>The previous chapters about scanners and recorders describe their
+      tonal characteristic, which is typically a linear translation of
+      density. Scanning and recording color negative film, however,. raises
+      the question of how the color information is transported. The densities
+      of the three layers in a color negative neither correspond directly to
+      the colorimetry of the original scene, nor do they correspond directly
+      to the colorimetry of the final print. So, how should a film scanner
+      translate the color information in a negative into digital
+      values?</p><p>In traditional film post production, the negative is optically
+      copied onto print film. The layers in the print film have a specific
+      sensitivity to the electromagnetic spectrum that constitutes the
+      sensation of colors. Optical printing is an image-capture process where
+      the print film “sees” the negative illuminated by the printer light
+      source. What the print film “sees” depends on the red, green, and blue
+      spectral sensitivities and the spectral power distribution of the light
+      source. The product of spectral sensitivity and spectral power
+      distribution is called spectral response.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id597920"></a>Status M</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id597928" class="indexterm"></a>For control of laboratory processing the density of
+        color negatives is measured with Status M densitometers. Status M is a
+        spectral response standardized by the International Standards
+        Organisation (ISO). The problem with Status M is that is does not
+        match the typical spectral response of the motion picture print
+        process.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id597944"></a>Printing Density</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id597952" class="indexterm"></a><a id="id597965" class="indexterm"></a>Imagine a densitometer having a light source that is
+        spectrally identical to the printer light source and red, green, and
+        blue light sensors having spectral sensitivities identical to those of
+        the print material. Such a densitometer would directly measure
+        printing densities, those are densities as “seen” by the print film.
+        In practice, such specialized densitometers are not used.</p>
+          <p><a id="id597997" class="indexterm"></a>The SMPTE released a set of spectral response curves
+        with [<span class="citation">the practical goal … to require that the printing
+        density measurements correctly specifies the printing gammas of
+        typical motion-picture color negative and intermediate
+        materials</span>]. An exact duplication of the actual spectral
+        response is not possible because of the large variety of printers and
+        materials that exist.</p>
+          
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id598062"></a>B.2. Film Scanner</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="scannerresponse"></a>
+              <p class="title">
+                <b>Figure B.2. ARRISCAN color calibration.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scannerresponse.html" class="figure"><img src="proxy/scannerresponse.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This image set shows the results of the ARRISCAN
+            calibration for Status M and Printing Density.</p>
+                  <p>You will need to have Javascript enabled in your
+            browser to view the samples.</p>
+                </div>
+              </div>
+            
+          </div></div><p>It seems to be a good concept to design the spectral response of
+      film scanners accordingly to the spectral response of the motion picture
+      print process. Admittedly, a scanner manufacturer has to consider other
+      factors as well, like dynamic range, signal to noise ratio, scanning
+      speed, and costs. Under those constraints, it may not be possible to
+      produce the desired spectral response with the light sources and digital
+      imaging sensors available.</p><p>Since each negative has a limited number of image-forming dyes one
+      can establish a transformation from the actual spectral response of the
+      scanner to the desired response. In this case, however, the scanner
+      would require a different transformation for each type of film, that is,
+      for each negative film having a different set of dyes.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id598090"></a>ARRISCAN</h3>
+              </div>
+            </div>
+          </div>
+          <p>ARRI calibrates each single scanner for twenty different film
+        stocks currently made by Kodak and Fuji. The user can choose whether
+        the scan should represent Status M density or Printing Density. An
+        additional advantage of this calibration is that it minimizes
+        differences between individual units caused by variations in the light
+        sources.</p>
+          <p><a href="apb.html#scannerresponse" title="Figure B.2. ARRISCAN color calibration.">Figure B.2</a> shows typical results of the
+        ARRISCAN calibration. The “raw“ scan looks neither like a Printing
+        Density scan nor like a Status M scan, but the “raw“ scan can be
+        transformed to produce a close match to each of the targets. The match
+        is not perfect but one should remember the SMPTE Printing Density is
+        not an exact duplication of the actual spectral response of the
+        optical printer.</p>
+          <p>In <a href="apb.html#printdens" title="Figure B.1. Status M and Printing Density.">Figure B.1</a>, one recognizes that Printing
+        Density “sees“ more red density than Status M. The overall look of a
+        scan made using Printing Density will be warmer than that of a scan
+        made using Status M spectral response. In many applications, Printing
+        Density has been approximated by raising the red gamma of Status M
+        data. This is demonstrated also in <a href="apb.html#scannerresponse" title="Figure B.2. ARRISCAN color calibration.">Figure B.2</a>.</p>
+          
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id598200"></a>B.3. Film Recorder</h2>
+            </div>
+          </div>
+        </div></div><p>Scanning and recording moves the images from camera negative to
+      intermediate film stock. If this process translates the printing
+      densities correctly, a print from the internegative will match a print
+      from the original negative. It was mentioned before that a film recorder
+      needs to be calibrated in regular intervals. This is usually done by
+      recording a series of patches that vary from minimum to maximum density.
+      Since there are no densitometers measuring SMPTE Printing Density,
+      density is measured as Status M.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id598219"></a>ARRILASER</h3>
+              </div>
+            </div>
+          </div>
+          <p>Most users of the ARRILASER calibrate the recorder with Status M
+        density measurements. As an approximation to printing density the red
+        gamma is <span class="emphasis"><em>lowered</em></span> on the recorder. One usual
+        calibration aim for the maximum code value in 10 bit log data is 1.89
+        for red and 2.046 for green and blue, this is called the “Carlos Aim“.
+        Other facilities use the “Kodak Aim“, which is 1.99, 2.16, 2.17. All
+        values are Status M density.</p>
+        </div>
+    </div>
+    <div class="copyright"><hr/>© 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="apa.html">Prev</a> </td>
+          <td width="20%" align="center"> </td>
+          <td width="40%" align="right"> <a accesskey="n" href="apc.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top"> </td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top"> </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 21:38:12 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:34:25 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.623
+  exclusion.robots: 0.071
+  exclusion.robots.policy: 0.059
+  esindex: 0.011
+  cdx.remote: 8.712
+  LoadShardBlock: 97.947 (3)
+  PetaboxLoader3.datanode: 89.062 (4)
+  PetaboxLoader3.resolve: 71.799 (2)
+  load_resource: 101.493
+  nav: 0.294 (6)
+-->

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    
+    <title>Chapter 4. Recording</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="ch03.html" title="Chapter 3. Scanning"/>
+    <link rel="next" href="ch05.html" title="Chapter 5. Digital Display Devices"/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="ch03.html">Prev</a> </td>
+          <th width="60%" align="center"> </th>
+          <td width="20%" align="right"> <a accesskey="n" href="ch05.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="chapter" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="recording"></a>Chapter 4. Recording</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id593960"></a>4.1. General Concepts</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="recorder"></a>
+              <p class="title">
+                <b>Figure 4.1. Aim for recorder calibration.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="recorder.html" class="figure"><img src="proxy/recorder.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The aim for the recorder calibration is the inverse
+            of the Cineon/DPX encoding. </p>
+                </div>
+              </div>
+            
+          </div></div><p>A film recorder stands at the end of the digital post production.
+      It brings digital images back to negative film, which is used to produce
+      the release prints.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id593973"></a>CRT Recorder</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id593981" class="indexterm"></a>A CRT film recorder consists of a small cathode ray tube
+        (see the <a href="ch05.html#monitor" title="5.1. CRT Monitors">next chapter</a>), a color wheel
+        with red, green, and blue filters and a camera. An image from the
+        computer is sent to the monochrome CRT, which is photographed once
+        through each of the color filters resulting in a full color image on
+        film.</p>
+          <p>In CRT recorders mainly camera negative film is used for the
+        recording because the CRT image is not bright enough to expose low
+        speed intermediate film. If the recorded program originates from film,
+        however, it will already contain grain from the camera negative that
+        was used in shooting. The recording will add additional grain since
+        the images are transferred to camera negative again. An additional
+        problem is that it is not possible to produce the maximum density
+        encoded in a DPX file, which is 2.046 log D.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594014"></a>Laser Recorder</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594022" class="indexterm"></a>A laser film recorder uses red, green, and blue lasers
+        and a rotating mirror deflecting the light beam back and forth across
+        the film frame. The lasers can output more energy than a CRT, which
+        enables recording on intermediate film in the same speed a CRT
+        recorder can expose the image on camera negative.</p>
+          <p><a id="id594045" class="indexterm"></a>Intermediate film has a much finer grain than camera
+        negative, as was already shown in <a href="ch02.html#grain" title="Figure 2.3. Grain structure of intermediate film (left) and of camera
+          negative film (right).">Figure 2.3</a>. Therefore,
+        one can produce a sharper image on intermediate film and avoids
+        building up additional grain.</p>
+          <p>Shooting on intermediate stock also allows the use of
+        polyester-based film, which is incredibly tough and difficult to tear.
+        As a result, release prints can be made directly from the original
+        polyester based digital negative, providing first-generation quality.
+        Rather than creating an IP and IN for release printing, many
+        productions just make an IP for protection. This delivers significant
+        cost savings when producing a limited release movie.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594080"></a>Calibration</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594087" class="indexterm"></a>The most common image format used in DI is the
+        Cineon/DPX format. As explained in the previous chapter, the DPX file
+        is a linear encoding of negative densities. Therefore, it is only
+        logical that the recorder transfers the DPX code values linearly into
+        densities. Scanning from film and recording back to film should not
+        alter the tonal characteristic of a scene.</p>
+          <p>To achieve this result both types of film recorders need to be
+        calibrated regularly. This is usually done by recording a series of
+        gray patches that vary from black to white onto negative film. The
+        patch densities are read from the negative with a densitometer and the
+        data is used to modify the intensity of the film recorder’s light
+        source to achieve the target gray scale density. The aim for the
+        recorder calibration is displayed in <a href="ch04.html#recorder" title="Figure 4.1. Aim for recorder calibration.">Figure 4.1</a>.</p>
+          
+          <div class="tip">
+            <p><a id="id594180" class="indexterm"></a>It is common practice to use the density produced by
+          the code value 445 as the LAD in the recorded negative.</p>
+          </div>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id594197"></a>4.2. ARRILASER</h2>
+            </div>
+          </div>
+        </div></div><p>The ARRILASER was introduced in 1999 and soon became the industry
+      standard for film recording. It was the first film recorder that used
+      solid state lasers. This achievement was recognized in 2001 by the
+      Academy of Motion Picture Arts and Science with an Scientific and
+      Engineering Award. The Academy stated: "The ARRI Laser film recorder
+      demonstrates a high level of engineering resulting in a compact,
+      user-friendly, low-maintenance device while at the same time maintaining
+      outstanding speed, exposure ratings and image quality."</p><p>The ARRILASER has the following important features.</p><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>Supports 1920 (HDTV), 2048, and 4096 pixels per line.</p>
+            </li>
+            <li>
+              <p>Recording on intermediate film in 1.7 seconds per frame (with
+          2K).</p>
+            </li>
+            <li>
+              <p>Reproduction of the full dynamic range of DPX files (2.046 log
+          D).</p>
+            </li>
+            <li>
+              <p>Low-maintenance solid state lasers.</p>
+            </li>
+          </ul>
+        </div><p>Today, the ARRILASER is the only laser film recorder on the
+      market.</p>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id594256"></a>4.3. Summary</h2>
+            </div>
+          </div>
+        </div></div><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>Images originating from camera negative should be recorded on
+          intermediate material to avoid additional grain.</p>
+            </li>
+            <li>
+              <p>A film recorder has to produce the same density range as an
+          optically created internegative, which is usually 2.0 log D above
+          base.</p>
+            </li>
+            <li>
+              <p>For highest quality the recording should be done with 4096
+          pixels per line.</p>
+            </li>
+          </ul>
+        </div>
+    </div>
+    <div class="copyright"><hr/>© 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="ch03.html">Prev</a> </td>
+          <td width="20%" align="center"> </td>
+          <td width="40%" align="right"> <a accesskey="n" href="ch05.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top"> </td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top"> </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 21:20:38 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:33:51 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.599
+  exclusion.robots: 0.065
+  exclusion.robots.policy: 0.053
+  esindex: 0.009
+  cdx.remote: 7.485
+  LoadShardBlock: 109.959 (3)
+  PetaboxLoader3.datanode: 83.137 (4)
+  PetaboxLoader3.resolve: 272.323 (2)
+  load_resource: 295.718
+  nav: 0.282 (6)
+-->

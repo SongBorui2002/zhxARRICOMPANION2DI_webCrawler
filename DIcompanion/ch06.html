@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    
+    <title>Chapter 6. Color Processing</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="ch05.html" title="Chapter 5. Digital Display Devices"/>
+    <link rel="next" href="ch07.html" title="Chapter 7. Final Thoughts"/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="ch05.html">Prev</a> </td>
+          <th width="60%" align="center"> </th>
+          <td width="20%" align="right"> <a accesskey="n" href="ch07.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="chapter" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="color"></a>Chapter 6. Color Processing</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id595510"></a>6.1. Color Rendering of Photographed Images</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="chromaticity"></a>
+              <p class="title">
+                <b>Figure 6.1. Gamut comparison of DLP, CRT, and print film in a
+          chromaticity diagram.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="chromaticity.html" class="figure"><img src="proxy/chromaticity.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The horseshoe shaped outline represents the
+            spectral colors. The closed circles and the triangle drawn in
+            solid lines represent the color gamut of a CRT monitor. The open
+            circles and the triangle drawn in dashed lines represent the gamut
+            of a DLP projector. The asterisks mark the locations of the red,
+            yellow, green, cyan, blue, and magenta color of a typical motion
+            picture print film projected with a Xenon lamp.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="gamut"></a>
+              <p class="title">
+                <b>Figure 6.2. Gamut comparison of DLP, CRT, and print film in CIELAB
+          space.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="gammut.html" class="figure"><img src="proxy/gammut.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The color gamut of print film is the solid gray
+            form. In the top row it is compared with the gamut of a DLP
+            projector rendered in color. In the bottom row it is compared with
+            the gamut of a CRT monitor, which is rendered in color as
+            well.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="crtgamut"></a>
+              <p class="title">
+                <b>Figure 6.3. Rendering of print film colors on a CRT monitor.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="crtgamut.html" class="figure"><img src="proxy/crtgamut.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The figure shows a set of 12x12x12 motion picture
+            print film colors displayed on a CRT monitor. The colors marked
+            with a white point cannot be accurately reproduced on the monitor,
+            they are outside of the monitor’s gamut.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="dlpgamut"></a>
+              <p class="title">
+                <b>Figure 6.4. Rendering of print film colors on a DLP projector.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="dlpgamut.html" class="figure"><img src="proxy/dlpgamut.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The figure shows a set of 12x12x12 motion picture
+            print film colors projected with a DLP projector. The colors
+            marked with a white point cannot be accurately reproduced with the
+            digital projector, they are outside of the projector’s
+            gamut.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="printcontrast"></a>
+              <p class="title">
+                <b>Figure 6.5. Scene in print film contrast rendering.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="printcontrast.html" class="figure"><img src="proxy/printcontrast.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This is the result of applying the transfer curve
+            (<a href="ch05.html#viewlut" title="Figure 5.4. Transfer curve for print film contrast simulation on CRT
+          monitor.">Figure 5.4</a>) to the DPX scan (<a href="ch03.html#scan_log" title="Figure 3.6. Scene in log density encoding.">Figure 3.6</a>). The grayscale characteristic is the same
+            as in <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>, but the colors look too
+            saturated.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="grayscale"></a>
+              <p class="title">
+                <b>Figure 6.6. Grayscale versus color matching.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="grayscale.html" class="figure"><img src="proxy/grayscale.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>While the two versions of the scene have very
+            similar grayscale characteristics, the colors look
+            different.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="lut"></a>
+              <p class="title">
+                <b>Figure 6.7. LUT</b>
+              </p>
+              <div class="mediaobject">
+                <a href="lut.html" class="figure"><img src="proxy/lut.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>In a LUT each input value is processed without
+            looking at the values of the other color channels. In the example
+            the red input value “50” is transformed to “70” no matter what the
+            values in the green and blue channels are.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="lut3d"></a>
+              <p class="title">
+                <b>Figure 6.8. 3D LUT</b>
+              </p>
+              <div class="mediaobject">
+                <a href="lut3d.html" class="figure"><img src="proxy/lut3d.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>A 3D LUT defines for each input color triple an
+            output triple, in the example the red input value “50” is
+            transformed to three different output values depending on the
+            green and blue values.</p>
+                </div>
+              </div>
+            
+          </div></div><p>So far we have mostly looked at the grayscale characteristics of
+      motion picture film and display devices. Now we need to look at the
+      color<sup>[<a id="id595522" href="ch06.html#ftn.id595522">2</a>]</sup> properties as well.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id595533"></a>Color Gamut</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id595540" class="indexterm"></a>Can all possible colors of motion picture print film be
+        reproduced on a monitor or on a DLP projector? Is the color gamut of
+        print film larger or smaller than the gamut of a digital display? The
+        answers to those questions are no and neither.</p>
+          <p>The color gamut is the set of colors that can be represented in
+        a digital display, in a print film, or in a reflection print. Each of
+        those media has a different gamut, that is, some colors seen in a
+        projected film cannot be reproduced on a computer monitor or on a
+        paper print.</p>
+          <p><a id="id595566" class="indexterm"></a>Almost all color systems work with three attributes, a
+        color may be described as an additive mixture of some amounts of red,
+        green, and blue light or as a subtractive mixture of cyan, magenta,
+        and yellow dyes in certain densities. Other color systems work with
+        attributes of perception like lightness, hue, and saturation. Since
+        there are always three dimensions, one talks about a <span class="emphasis"><em>color
+        space</em></span>.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id595591"></a>CIE Color Spaces</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id595598" class="indexterm"></a><a id="id595608" class="indexterm"></a>The Comission Internationale De L'Eclairage (CIE) has
+        established a family of color spaces, which are used to specify colors
+        independently from the medium in which they are generated. One of
+        those color spaces is the CIEXYZ space. Imagine a specific hue of
+        green for example, which appears on a motion picture print film, a
+        computer monitor, and a paper print. The numbers describing the CMY
+        dye densities or the RGB values of that color will be different for
+        each sample. But if all three samples look identical to a human
+        observer they will have the same XYZ values assigned to them.</p>
+          <p><a id="id595636" class="indexterm"></a>Therefore, the CIE color spaces are useful to compare
+        the gamut of different media. A common way to do this is to plot the
+        xy-coordinates<sup>[<a id="id595653" href="ch06.html#ftn.id595653">3</a>]</sup> of the primary colors in a so called chromaticity
+        diagram, as shown in <a href="ch06.html#chromaticity" title="Figure 6.1. Gamut comparison of DLP, CRT, and print film in a
+          chromaticity diagram.">Figure 6.1</a>. The horseshoe
+        shaped outline represents the spectral colors. All colors visible to
+        humans fall into this area. The closed points mark the locations of
+        the red, green, and blue primary colors of a CRT monitor. All colors
+        the monitor can produce fall into the triangle between those points.
+        The open circles and the triangle drawn in dashed lines represent the
+        gamut of a DLP projector.</p>
+          <p><a id="id595685" class="indexterm"></a>The color mixture in print film, unlike in monitors and
+        DLP projectors, is not additive but subtractive. With subtractive
+        mixture the color gamut in a chromaticity diagram is rather a
+        hexagonal shape than a triangle. The asterisks in <a href="ch06.html#chromaticity" title="Figure 6.1. Gamut comparison of DLP, CRT, and print film in a
+          chromaticity diagram.">Figure 6.1</a> mark the locations of the red, yellow,
+        green, cyan, blue, and magenta color of a typical motion picture print
+        film (in additive color mixture, the yellow, cyan, and magenta colors
+        fall onto the lines between the primary colors).</p>
+          <p>The problem with chromaticity diagrams is that they show only
+        two thirds of the picture. As explained before, there are always three
+        attributes needed to describe colors. The chromaticity diagram ignores
+        the lightness and can therefore lead to wrong conclusions. Looking at
+        <a href="ch06.html#chromaticity" title="Figure 6.1. Gamut comparison of DLP, CRT, and print film in a
+          chromaticity diagram.">Figure 6.1</a> you might assume that the color gamut
+        of a CRT is completely enclosed by the gamut of print film, but the
+        situation is not that simple.</p>
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id595772"></a>Gamut Comparison</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id595780" class="indexterm"></a><a id="id595788" class="indexterm"></a>For a thorough comparison of color gamuts, one has to
+        look at all three dimensions of color. To compare print film with
+        monitor and DLP projector the CIELAB space is used in <a href="ch06.html#gamut" title="Figure 6.2. Gamut comparison of DLP, CRT, and print film in CIELAB
+          space.">Figure 6.2</a>. This color space is derived from the XYZ color
+        space and represents colors in terms of lightness and two opponent
+        color directions (red-green and yellow-blue).</p>
+          
+          <p><a id="id595868" class="indexterm"></a><a id="id595877" class="indexterm"></a>Now, one can see the full picture. Motion picture print
+        film has a wider gamut in the darker colors, especially in the blue
+        and cyan hues. DLP and CRT monitor can produce more saturated bright
+        colors in the red, green, and blue hues, but they cannot reproduce the
+        yellow of print film, although the DLP does a better job than the CRT.
+        The results have some consequences for the DI process, which are
+        discussed in the section about <a href="ch06.html#colorencoding" title="Color Encoding">color
+        encoding</a>.</p>
+          <p>Another way to illustrate the color gamut differences is
+        presented in <a href="ch06.html#crtgamut" title="Figure 6.3. Rendering of print film colors on a CRT monitor.">Figure 6.3</a> and <a href="ch06.html#dlpgamut" title="Figure 6.4. Rendering of print film colors on a DLP projector.">Figure 6.4</a>. A set of 12x12x12 equally spaced density values
+        is recorded to negative film, printed, and the resulting colors are
+        measured. The colors that are outside of the gamut of the digital
+        display are marked. Again, one sees that many of the blue and cyan
+        hues can not be accurately reproduced.</p>
+          
+          
+          <p>Looking at the gamut of CRT and the DLP one realises a large
+        improvement in the latter and wonders if future technologies will
+        bring out a digital display that can reproduce all colors of print
+        film. The chances are that it will not happen. Principal differences
+        exist in the performance of additive and subtractive color mixture.
+        Subtractive mixture reaches the maximum saturation of colors in lower
+        lightness levels. So when Digital Cinema becomes the primary release
+        form it certainly will change the look of feature films: more
+        saturated bright colors, less saturated darker colors.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id596035"></a>Color Matching</h3>
+              </div>
+            </div>
+          </div>
+          <p>If the sample image was displayed with the transfer curve
+        developed in the previous chapter (refer to <a href="ch05.html#viewlut" title="Figure 5.4. Transfer curve for print film contrast simulation on CRT
+          monitor.">Figure 5.4</a>) the result would look like in <a href="ch06.html#printcontrast" title="Figure 6.5. Scene in print film contrast rendering.">Figure 6.5</a>. The image has the same grayscale
+        characteristics as <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>, but the colors look
+        wrong. Even without having seen the reference print one would consider
+        the turf as much too saturated (nowhere could a man walk among leaves
+        so green).</p>
+          
+          
+          <p><a id="id596186" class="indexterm"></a>Transfer curves like the one in <a href="ch05.html#viewlut" title="Figure 5.4. Transfer curve for print film contrast simulation on CRT
+          monitor.">Figure 5.4</a> are usually implemented as a lookup-table (LUT).
+        As depicted in <a href="ch06.html#lut" title="Figure 6.7. LUT">Figure 6.7</a>, a LUT defines for each input
+        code value an output code value. A LUT may have three channels to
+        handle the red, green, and blue values differently, but each color
+        value is processed without looking at the values of the other color
+        channels. It is not possible to adjust the contrast of RGB images
+        without changing the saturation as well. The monitor transfer function
+        increases the contrast of the DPX scan to match the projected print
+        film. At the same time the saturation is increased to a level higher
+        than in the print film. This is illustrated in <a href="ch06.html#grayscale" title="Figure 6.6. Grayscale versus color matching.">Figure 6.6</a></p>
+          
+          <p><a id="sectlut3d"></a><a id="id596290" class="indexterm"></a>By comparison, a three-dimensional lookup-table (3D LUT)
+        defines for each input color triple an output triple, see <a href="ch06.html#lut3d" title="Figure 6.8. 3D LUT">Figure 6.8</a>. Therefore, a 3D LUT can render images where all
+        three attributes of color are controlled independently: lightness,
+        hue, and saturation. For correct rendering of grayscale
+        <span class="emphasis"><em>and</em></span> colors a 3D LUT is needed.</p>
+          
+          <p>A 3D LUT for matching the display of DPX files on a computer
+        monitor to print film was used to produce <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>.</p>
+          <p>In order to built a 3D LUT one has to measure the colors
+        generated by a set of code values on monitor and on print film.
+        Measuring is usually done in the CIEXYZ color space. The effort in
+        generating a 3D LUT is caused by the fact that the number of colors
+        grows with the third power of the number of points in each channel.
+        For its custom calibration service ARRI uses
+        12<sup>3</sup> = 1728 different colors. The color set
+        is displayed in <a href="ch06.html#crtgamut" title="Figure 6.3. Rendering of print film colors on a CRT monitor.">Figure 6.3</a> and <a href="ch06.html#dlpgamut" title="Figure 6.4. Rendering of print film colors on a DLP projector.">Figure 6.4</a>.</p>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id596404"></a>6.2. Color Correction</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="dpxworkflow"></a>
+              <p class="title">
+                <b>Figure 6.9. DI work flow based on log encoded image data.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="dpxworkflow.html" class="figure"><img src="proxy/dpxworkflow.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The entire work flow is based on Cineon/DPX files.
+            They are the input to and output from the color correction
+            application. Only for viewing purposes is a display LUT used that
+            mimics the non-linear characteristic of print
+            film.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="videoworkflow"></a>
+              <p class="title">
+                <b>Figure 6.10. DI work flow based on video encoded image data.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="videoworkflow.html" class="figure"><img src="proxy/videoworkflow.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>“Video encoded” does not necessarily mean the
+            images are stored on a video device. The important point is that
+            the images are displayed directly on the display without a display
+            LUT, so the image data represent colors in the gamut of the
+            display instead of the gamut of film.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="loggrade"></a>
+              <p class="title">
+                <b>Figure 6.11. Scene graded as “day for night” in log encoding.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="loggrade.html" class="figure"><img src="proxy/loggrade.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>Since the image data is a linear representation of
+            (log) scene luminance the tonal scale can be moved over a wide
+            range.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="videograde"></a>
+              <p class="title">
+                <b>Figure 6.12. Scene graded as “day for night“ in video encoding.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="videograde.html" class="figure"><img src="proxy/videograde.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>In video images, where the data is not linear to
+            the scene luminance, it may be difficult to restore the compressed
+            tonal values. </p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="whitepoint"></a>
+              <p class="title">
+                <b>Figure 6.13. White points of video and film.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="whitepoint.html" class="figure"><img src="proxy/whitepoint.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The image on the left hand side represents the
+            white point used in video systems, which is 6500 K. It is assumed
+            that your monitor is adjusted to that color temperature. The next
+            image is the white point of a film projector according to SMPTE
+            196M (5400 K). The image on the right hand side is the white as
+            seen by an observer adapted to the conditions in the screening
+            room.</p>
+                </div>
+              </div>
+            
+          </div></div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="colorencoding"></a>Color Encoding</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id596422" class="indexterm"></a>Reading the previous section one may wonder whether
+        color information in the negative film is lost in the DI process.
+        Another question is, what happens with the colors of a CRT or DLP that
+        cannot be put on film?</p>
+          <p><a id="id596438" class="indexterm"></a><a id="id596451" class="indexterm"></a>There are two principal methods of image encoding in the
+        DI process. The first one is illustrated in <a href="ch06.html#dpxworkflow" title="Figure 6.9. DI work flow based on log encoded image data.">Figure 6.9</a>. The original camera negative (OCN) is
+        scanned as DPX files, which are loaded into a color correction
+        application. To display the images on a CRT or DLP, the application
+        transforms the image data, typically with a 3D LUT as described in the
+        previous <a href="ch06.html#sectlut3d">section</a>. This transformation
+        is done on the fly while the images are displayed, it is not rendered
+        permanently into the data. The result of the color correction is saved
+        in DPX files again for recording to film. If the 3D LUT produces a
+        good match the prints from the digital IN will look like the images
+        seen on the DLP projector. So what happens with the colors of print
+        film that are outside of the gamut of the DLP? They are not lost since
+        the DPX format carries negative film densities. The 3D LUT will
+        approximate those colors with colors from inside the DLP gamut. This
+        can bee seen in <a href="ch06.html#dlpgamut" title="Figure 6.4. Rendering of print film colors on a DLP projector.">Figure 6.4</a>. It is worth it to point
+        out that the out-of-gamut colors do not constitute a large portion of
+        the colors in natural scenes. In most cases the digital image will be
+        a close approximation of the results on print film. There do remain
+        some uncertainties for the colorist and test recordings may be
+        necessary to find the wanted look. It may be a good practice to record
+        a few feet of an image like in <a href="ch06.html#dlpgamut" title="Figure 6.4. Rendering of print film colors on a DLP projector.">Figure 6.4</a>, print it,
+        and compare the result with the digital display of the same
+        image.</p>
+          
+          <p><a id="id596557" class="indexterm"></a>A principally different DI work flow is shown in <a href="ch06.html#videoworkflow" title="Figure 6.10. DI work flow based on video encoded image data.">Figure 6.10</a>. Here the film is transferred to digital
+        realm with an HD telecine or, alternatively, DPX files from a film
+        scanner are converted to video images. That does not necessarily mean
+        the images are stored on a video device like a disk recorder or a VTR.
+        The important point is that the images are displayed directly on a
+        monitor or a DLP without a display LUT. Therefore, the image data
+        represent colors in the gamut of the display instead of the gamut of
+        film. It is the task of the colorist working on the telecine to create
+        a good reproduction. The final color correction is either done during
+        the transfer or a so called best-light transfer is used for further
+        sessions. Finally, the color corrected images have to be transformed
+        into negative densities for recording on film. This transformation can
+        be carried out by the ARRILASER software for example.</p>
+          
+          <p>In this process colors specific to print film may be lost,
+        because it is difficult to restore them once they are mapped to their
+        approximations in the display gamut. In addition, the colorist may
+        create colors that are visible on the digital display but not on film.
+        Some applications provide an out-of-gamut warning where those colors
+        are highlighted in the image. By comparison, the first method
+        described above only can generate colors that are reproducible on
+        film, because the DPX files encode negative densities and the 3D LUT
+        constrains the gamut of the display where it extends the gamut of
+        print film.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id596675"></a>Primary Color Correction</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id596683" class="indexterm"></a>The film laboratory’s color correction is easily
+        simulated in DI if log encoded images are used. When the printer
+        lights are incremented, by 2 points for example, the exposure of the
+        print film is increased by 0.05 log E; the print will become darker.
+        The same result would happen if the negative was 0.05 log D less
+        dense. Hence, we can simply subtract the equivalent number of code
+        values (500*0.05 = 25) from a DPX file to achieve the same effect.
+        Printer corrections to change the color balance of an image work in
+        the same way. Let us assume the red printer light is incremented by 2
+        points. This will increase the red-absorbing, that is cyan, dye
+        density in the print; it will look less red or more cyan. Subtracting
+        25 code values from the red channel of the DPX image will alter the
+        color balance in a very similar way. Large alterations of the printer
+        lights are not so easily represented as digital values. That is
+        because the primary colors of the optical printer are not perfectly
+        selective. Changing the red printer lights by a large amount will also
+        affect the green-sensitive, magenta-dye-forming layer.</p>
+          <p>Naturally, the DI process offers much more than the printer
+        light color correction. Otherwise, the whole venture would not make
+        sense, would it? DI colorists can bend the gradation curves in any
+        way, change hues and saturation, lighten or darken parts of the image.
+        The possibilities are almost endless, but it may be a good idea to
+        start with the simple RGB offsets to align lightness and color balance
+        of the shots. This gives similar results as the DOP would see on an
+        answer print. Take it from there wherever your creative mind wants to
+        go.</p>
+          <p>Another advantage of the primary RGB correction is that it is
+        easily reproducible in any software. Once colorist and DOP have
+        defined the basic look of each shot in a sequence, the RGB offsets can
+        be passed to the VFX department. Virtually all VFX software packages
+        can add or subtract an offset from an image. Therefore, the VFX artist
+        can have the elements of a composite displayed with the correct
+        lightness and color balance. This is the digital replacement for the
+        match clips used in traditional movie post production.</p>
+          <p>Now, we are able to reveal the full history of the image
+        displayed in<a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>. It was scanned with an
+        ARRISCAN film scanner as 10 bit DPX file. Color correction was done by
+        adding the equivalent of 3 printer lights in all channels to show more
+        details in the shadows. One printer light in blue was subtracted to
+        balance the color (the total correction is +3, +3, +2). The color
+        corrected image, still in 10 bit DPX format, was processed with a 3D
+        LUT and the output rounded to 8 bit. The 3D LUT has been generated for
+        the DI department at ARRI Film &amp; TV to match the display of DPX
+        files on a Sony GDM 900 CRT monitor to the projection of a print on
+        Kodak 2383 Vision film.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id596804"></a>A Color Correction Example</h3>
+              </div>
+            </div>
+          </div>
+          <p>To summarize the results of the last two chapters, we present a
+        somewhat artificial example. Imagine, after scanning the scene in
+        <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a> the director decides that the footage
+        should be used as “day for night”.</p>
+          <p>This is a technique used in cinematography for shooting
+        exteriors in daylight and making them look like a night shoot.
+        Traditionally, it involves underexposing by two stops and using a
+        filter to provide a tint, which is often a lavender-blue.</p>
+          <p><a id="id596836" class="indexterm"></a>In the DI process based on DPX files the image is
+        corrected by the equivalent of -9, -10, -6 printer lights. At the same
+        time the gamma is reduced to bring back some details in the shadows.
+        The result is presented in <a href="ch06.html#loggrade" title="Figure 6.11. Scene graded as “day for night” in log encoding.">Figure 6.11</a>.</p>
+          <p><a id="id596860" class="indexterm"></a>In the DI work flow based on video files, offset, gain,
+        and gamma controls were used to match the previous result. But we
+        encounter some difficulties since the non-linear function is already
+        rendered into the image data. Once the shadows and highlights of an
+        image are compressed it may become hard to change the look, at least
+        when a dramatic change is required. As can be seen in <a href="ch06.html#videograde" title="Figure 6.12. Scene graded as “day for night“ in video encoding.">Figure 6.12</a>, there is less detail in the shadows and
+        highlights because the tonal compression was introduced before the
+        final color correction. Certainly, a skillful colorist could produce a
+        better result, but he or she would have to find a way to revert the
+        transfer curve applied to the image before.</p>
+          
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id596991"></a>Problems with Color Film</h3>
+              </div>
+            </div>
+          </div>
+          <p>Motion picture film has some attributes which cause notorious
+        problems in DI and VFX. Photographing perfectly neutral objects will
+        not result in equal densities above base in the negative.
+        Consequently, recording equal RGB values on a film recorder will not
+        produce neutral grays in a print made from the recorded negative. This
+        is a fundamental difference compared to the world of computer or video
+        images, where equal RGB values are neutral by definition.</p>
+          <p>As long as the display system produces a good match between the
+        digital preview and the print film the colorist can handle the
+        problem. Admittedly, it is difficult when coming from video color
+        correction. The color balance of an image may, for example, change
+        from bluish to yellowish when the overall lightness is
+        increased.</p>
+          <p>If film survives long enough manufacturers may produce negative
+        and print film that are better suited for digital post processing.
+        Some post production facilities have started to work in an idealized
+        film color space, where equal code values represent neutral colors.
+        They are using transformations at both ends, scanner and recorder, to
+        compensate for the real-world film characteristic.</p>
+          <p>Another group of problems in digital film work is related to the
+        differences in viewing conditions and color temperature between film
+        and video. Video or computer images are normally placed in front of an
+        illuminated background compared with the dark surround in a projection
+        room. As discussed before, the surround influences the perceived
+        contrast of an image.</p>
+          <p><a id="id597049" class="indexterm"></a>The white point of video is 6500 Kelvin compared with
+        5400 K in a film projection, which looks considerably warmer in a
+        side-by-side comparison where the observer is adapted to the video
+        color temperature. In a dark screening room the observer will adapt to
+        the color temperature of the projector but because of missing visual
+        references the adaptation will only be partial. Therefore, the white
+        of projected film is perceived as warmer than the white on a video
+        monitor; this is illustrated in <a href="ch06.html#whitepoint" title="Figure 6.13. White points of video and film.">Figure 6.13</a>.</p>
+          <div class="tip">
+            <p>From our experience in setting up color correction rooms we
+          can only suggest matching the viewing conditions of the final
+          output, and this is the screening room, as close as possible. Switch
+          off any background lights, turn the monitor or the DLP to a white
+          point of 5400 K, and use a lamp with the same color temperature to
+          illuminate the colorist’s desktop, keyboard, and control
+          panel.</p>
+          </div>
+          
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597146"></a>6.3. Summary</h2>
+            </div>
+          </div>
+        </div></div><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>The set of colors that can be represented in a medium is
+          called color gamut.</p>
+            </li>
+            <li>
+              <p>The color gamut of motion picture print film has a different
+          form than the gamut of a digital display like a CRT or a DLP. The
+          gamut of print film is wider in the darker colors, especially in the
+          blue and cyan hues. DLP and CRT monitor can produce more saturated
+          bright colors in the red, green, and blue hues, but they can not
+          reproduce the yellow of print film.</p>
+            </li>
+            <li>
+              <p>DLP projectors have a larger gamut than CRT monitors.</p>
+            </li>
+            <li>
+              <p>A three-dimensional lookup-table (3D LUT) can be used to
+          display digital images that match the grayscale and colors of print
+          film. Colors that are outside of the display gamut are approximated
+          with colors from within the gamut.</p>
+            </li>
+            <li>
+              <p>There are two principally different methods of image encoding
+          in the DI process.</p>
+              <div class="itemizedlist">
+                <ul type="circle">
+                  <li>
+                    <p>One uses DPX files, which represent negative film
+              densities, as input and output. A display LUT is used to render
+              a preview of the data.</p>
+                  </li>
+                  <li>
+                    <p>The other method works with data that is directly
+              displayed without using a LUT. The image data represent colors
+              in the gamut of the display instead of the gamut of film. The
+              data needs to be converted into density values before it is
+              recorded to film.</p>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <p>The laboratory’s color correction with printer light
+          adjustments is easily simulated in the DI process.</p>
+            </li>
+            <li>
+              <p>Changing the look of a scene, after a tonal compression has
+          been applied, may be difficult.</p>
+            </li>
+            <li>
+              <p>Negative and print film are not RGB balanced, meaning equal
+          RGB values do not represent neutral colors.</p>
+            </li>
+          </ul>
+        </div>
+      <div class="footnotes">
+        <br/>
+        <hr width="100" align="left"/>
+        <div class="footnote">
+          <p><sup>[<a id="ftn.id595522" href="ch06.html#id595522">2</a>] </sup>Apologies to the English folks for using the American
+          spelling.</p>
+        </div>
+        <div class="footnote">
+          <p><sup>[<a id="ftn.id595653" href="ch06.html#id595653">3</a>] </sup>The xy (small caps) coordinates are derived from the XYZ
+            coordinates by projecting the XYZ space onto a plane. Think of
+            holding a three-dimensional object under a lamp and looking at the
+            projected shadow.</p>
+        </div>
+      </div>
+    </div>
+    <div class="copyright"><hr/>© 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="ch05.html">Prev</a> </td>
+          <td width="20%" align="center"> </td>
+          <td width="40%" align="right"> <a accesskey="n" href="ch07.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top"> </td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top"> </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 21:45:48 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:33:52 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.82
+  exclusion.robots: 0.088
+  exclusion.robots.policy: 0.07
+  esindex: 0.014
+  cdx.remote: 22.115
+  LoadShardBlock: 433.438 (3)
+  PetaboxLoader3.datanode: 126.494 (4)
+  PetaboxLoader3.resolve: 307.307 (3)
+  load_resource: 122.252
+  nav: 0.2 (6)
+-->

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+
+    <meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+
+    <link href="figure.css" rel="stylesheet" type="text/css"/>
+
+    <style>
+    	div.gui { margin:10px; }
+    </style>
+
+    <script language="JavaScript1.2">
+    image1 = new Image(512, 280);
+    image2 = new Image(512, 280);
+    image3 = new Image(512, 280);
+    image4 = new Image(512, 280);
+    image5 = new Image(512, 280);
+    image6 = new Image(512, 280);
+    image7 = new Image(512, 280);
+
+    function CacheImages(print, up) {
+    	if (print) {
+    		image1.src = "figures/scanner_print.0001.png";
+    		image2.src = "figures/scanner_print.0002.png";
+    		image3.src = "figures/scanner_print.0003.png";
+    		image4.src = "figures/scanner_print.0004.png";
+    		image5.src = "figures/scanner_print.0005.png";
+    		image6.src = "figures/scanner_print.0006.png";
+    		image7.src = "figures/scanner_print.0007.png";
+    	} else {
+    		image1.src = "figures/scanner.0001.png";
+    		image2.src = "figures/scanner.0002.png";
+    		image3.src = "figures/scanner.0003.png";
+    		image4.src = "figures/scanner.0004.png";
+    		image5.src = "figures/scanner.0005.png";
+    		image6.src = "figures/scanner.0006.png";
+    		image7.src = "figures/scanner.0007.png";
+    	} Select();
+    }
+
+    function Select() {
+    	var list = document.switchboard.imgselect;
+    	var img = list.options[list.selectedIndex].value;
+    	document.display.src = eval(img + ".src")
+    }
+
+    </script>
+  </head>
+
+  <body onload="CacheImages(0)">
+ 
+  	<div id="booktitle">ARRI COMPANION TO DI</div> 
+  	<p class="title">
+    	<b>Figure&nbsp;B.2.&nbsp;ARRISCAN Color Calibration.</b>
+    </p> 
+    <img height="280" name="display" src="scanner.0003.png" width="512"/> 
+    <form name="switchboard">
+      <div class="gui"><input name="imgview" onclick="CacheImages(1)" type="radio" value="print"/>Print Preview <input checked="checked" name="imgview" onclick="CacheImages(0)" type="radio" value="log"/>Logarithmic</div>
+
+      <div class="gui">
+        <select name="imgselect" onchange="Select()" size="7">
+          <option selected="selected" value="image3">Status M Aim</option>
+
+          <option value="image4">Status M Scanner</option>
+
+          <option value="image1">Printing Density Aim</option>
+
+          <option value="image2">Printing Density Scanner</option>
+
+          <option value="image5">Scanner</option>
+
+          <option value="image6">Status M (High Red Gamma) Aim</option>
+
+          <option value="image7">Status M (High Red Gamma) Scanner</option>
+        </select>
+      </div>
+
+      <p>This image set shows the results of the ARRISCAN calibration for
+      Status M and Printing Density.</p>
+
+      <p>You can select the display of different images in the menu above.
+      “Status M Aim“ and “Printing Density Aim“ show how the color samples
+      would look if the scanner had exactly the characteristic of ISO Status M
+      respectively SMPTE Printing Density. The image titled “Scanner” presents
+      how the ARRISCAN “sees” the colors without transformation, which is
+      different from both, Status M and Printing Density. The results of the
+      calibration are displayed in “Status M Scanner“ and “Printing Density
+      Scanner“.</p>
+
+      <p>An approximation of SMPTE Printing Density is to scan accordingly
+      to Status M with a raised gamma in red. This is demonstrated in “Status
+      M (High Red Gamma) Aim” and “Status M (High Red Gamma) Scanner”.</p>
+
+      <p>The images are displayed in log encoding, as a Cineon/DPX scan would
+      look on a monitor without using a LUT. When the option “Print Preview” is
+      turned on the same images processed with a 3D LUT are displayed. This
+      gives an estimate of the colors appearing in a print made
+      from the recorded data.</p>
+    </form>
+	<div class="navfooter">
+	  <hr/>
+	  <a href="apb.html#scannerresponse">Appendix B</a>
+	</div>    
+	</body>
+</html><!--
+     FILE ARCHIVED ON 22:19:50 Jan 27, 2025 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:50:13 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.59
+  exclusion.robots: 0.087
+  exclusion.robots.policy: 0.077
+  esindex: 0.009
+  cdx.remote: 33.819
+  LoadShardBlock: 282.532 (3)
+  PetaboxLoader3.datanode: 263.926 (4)
+  PetaboxLoader3.resolve: 166.948 (2)
+  load_resource: 150.522
+  nav: 0.245 (6)
+-->

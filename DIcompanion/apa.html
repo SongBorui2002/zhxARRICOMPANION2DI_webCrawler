@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1"/>
+    
+    <title>Appendix&nbsp;A.&nbsp;File Formats</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="ch07.html" title="Chapter�7.�Final Thoughts"/>
+    <link rel="next" href="apb.html" title="Appendix�B.�Color Characteristics of Scanners and Recorders"/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="ch07.html">Prev</a>&nbsp;</td>
+          <th width="60%" align="center">&nbsp;</th>
+          <td width="20%" align="right">&nbsp;<a accesskey="n" href="apb.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="appendix" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="dpxcineon"></a>Appendix&nbsp;A.&nbsp;File Formats</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597361"></a>A.1.&nbsp;Cineon File Format</h2>
+            </div>
+          </div>
+        </div></div><p><a id="id597369" class="indexterm"></a>This file format was introduced by Kodak in th early
+      1990's for data exchange in the Cineon system. The code values in the
+      Cineon file represent negative film densities (see <a href="ch03.html#cineon" title="Figure�3.5.�Encoding of negative densities in the Cineon/DPX file
+          format.">Figure&nbsp;3.5</a>). A range of 2.046 log D is encoded in 10 bit
+      values, which equals 1024 levels. The red, green, and blue values of one
+      pixel are packed into 32 bits making the Cineon file 50% smaller than a
+      16 bit format, where 48 bits are used to store one RGB pixel. This not
+      only reduces the disk capacity needed for storage, but also the
+      bandwidth needed for play-back.</p>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597391"></a>A.2.&nbsp;DPX File Format</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="clipping"></a>
+              <p class="title">
+                <b>Figure&nbsp;A.1.&nbsp;High density range in camera negative.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="clipping.html" class="figure"><img src="proxy/clipping.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The image on the left hand side of the top row is a
+            DPX scan of a Vision 2 500T negative film (Kodak 5218). The scan
+            shows clipping in the candle lights which becomes visible when the
+            image is color corrected to a lower brightness level (bottom row).
+            </p>
+                  <p>The scan on the right hand side of the top row was
+            made with an extended dynamic range of 2.2 instead of the standard
+            value 2.046 log D. The color corrected image in the bottom row
+            shows no clipping.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="clip_preview"></a>
+              <p class="title">
+                <b>Figure&nbsp;A.2.&nbsp;Print preview of high density range in camera
+          negative.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="clip_preview.html" class="figure"><img src="proxy/clip_preview.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This shows the top left scan from <a href="apa.html#clipping" title="Figure�A.1.�High density range in camera negative.">Figure&nbsp;A.1</a> rendered with a print preview 3DLUT. While
+            the scan shows clipping it is not visible in the print because of
+            the highlight compression.</p>
+                  
+                </div>
+              </div>
+            
+          </div></div><p><a id="id597399" class="indexterm"></a><a id="id597407" class="indexterm"></a><a id="id597417" class="indexterm"></a>In 1994, the SMPTE (Society of Motion Picture and
+      Television Engineers) standardized the DPX (Digital Moving-Picture
+      Exchange) format. The SMPTE adopted the 10 bit encoding of the Cineon
+      format but a DPX file can contain image data in various formats. The bit
+      depth can be 8, 10, 12, or 16 bit. The data can represent film
+      densities, PAL, NTSC, or HDTV code values. References made in this
+      document to the DPX format pertain to the 10 bit density encoding.
+      Nevertheless, it is important to understand that a DPX file can contain
+      other image data as well. Also, the 10 bit encoding is not limited to
+      density data. Digital video uses 10 bits as well and a 10 bit DPX file
+      may contain data that is meant to be viewed on a video monitor.</p><p>The DPX file has a header describing the format and encoding of
+      the data, but since the file format was predominantly used for film
+      scanning, some applications assume the file always contains film
+      densities and do not handle the header correctly. The header of the DPX
+      format can hold further information important for digital mastering like
+      key code and time code. Alas, the DPX header does not contain a field
+      for the tape name, which is another source of confusion.</p><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id597445"></a>Are 10 Bits Enough?</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id597453" class="indexterm"></a>Cineon and DPX files have been used for more than 10
+        years in VFX and in DI productions. Nevertheless, there is ongoing
+        discussion whether the dynamic range and quantization of the 10 bit
+        format is sufficient.</p>
+          <p><a id="id597470" class="indexterm"></a>Since the average base density is mapped to the code
+        value 95, there remains a range of 928 code values for the density
+        above base, which equals 1.86 log D. The characteristic curve of
+        camera negatives has a roll-off, or &ldquo;shoulder&rdquo;, the density does not
+        increase linearly beyond an exposure of 9 stops (1.6 log D). A scene
+        with very bright highlights, however, can result in a negative having
+        densities above 1.86. Those highlights will be lost in a standard DPX
+        scan; the effect is called <span class="emphasis"><em>clipping</em></span> and is
+        demonstrated in <a href="apa.html#clipping" title="Figure�A.1.�High density range in camera negative.">Figure&nbsp;A.1</a>.</p>
+          <p>Film scanners like the ARRISCAN can capture density information
+        above 2.046 log D but the standard 10 bit encoding will not include
+        this data. One could extend the dynamic range by reducing the
+        quantization steps. For example, with a quantization of 1/465 log D
+        instead of the standard value 1/500 log D the dynamic range will be
+        1023/465=2.2 log D. This encoding was used for the image on the right
+        hand side of <a href="apa.html#clipping" title="Figure�A.1.�High density range in camera negative.">Figure&nbsp;A.1</a>.</p>
+          
+          <p>The reduced quantization could be countervailed by using an
+        image format with more bits (e.g. a 12 or 16 bit DPX file), but this
+        would increase the size of the files by 50%. The question is whether
+        the problem is grave enough to justify the additional disk capacity
+        and bandwidth needed for the scans. Examples like the one displayed
+        above are rare and even if a scan shows some clipping it may not be
+        visible in a print made from the recorded negative; this is
+        demonstrated in <a href="apa.html#clip_preview" title="Figure�A.2.�Print preview of high density range in camera
+          negative.">Figure&nbsp;A.2</a>.</p>
+          <p>Computer generated images, in VFX or animation for example, are
+        very often stored in 16 bit file formats. In such applications, it can
+        be beneficial to save the film scans and intermediate results with the
+        same bit depth. Also, most color correction systems extend the 10 bit
+        data to 16 or more bits to avoid rounding errors during
+        processing.</p>
+          
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597663"></a>A.3.&nbsp;Grayscale Encoding in Digital Files</h2>
+            </div>
+          </div>
+        </div></div><p>Four different ways of encoding the tonal composition of a scene
+      in a digital file have been presented in this document. They are
+      summarized below.</p><div class="variablelist">
+          <dl>
+            <dt>
+              <span class="term">Photographic</span>
+            </dt>
+            <dd>
+              <p>The photographic encoding uses an S-shaped transfer curve
+              introducing a shadow and highlight compression. The code values
+              are not one-to-one with the relative luminance in the original
+              scene. Such files may be created by processing film scans with a
+              LUT for print film simulation. Visually color correcting film in
+              a telecine may result in a similar transfer curve, depending on
+              the intent of the colorist. Usual file formats are DPX, TIFF,
+              TARGA, and others.</p>
+              <p>While the transfer is not one-to-one, the image will be
+              regarded as a good reproduction of the original scene.</p>
+            </dd>
+            <dt>
+              <span class="term">Logarithmic</span>
+            </dt>
+            <dd>
+              <p>The code values in a logarithmic file are linearly related
+              to the logarithm of the relative luminance in the original
+              scene. Commonly, such files are created by scanning negative
+              film with a scanner. Usual file formats are Cineon and 10 bit
+              log DPX.</p>
+              <p>The image looks &ldquo;flat&rdquo;; the shadows are too bright and
+              white objects are too dark.</p>
+            </dd>
+            <dt>
+              <span class="term">Linear (Full Range)</span>
+            </dt>
+            <dd>
+              <p>The code values in a linear file are linearly related to
+              the relative luminance in the original scene. Such files are
+              created by digital cameras or by converting film scans. Usual
+              file formats are 16 bit DPX or TIFF, or floating point formats
+              like Open EXR.</p>
+              <p>The image looks very dark since specular highlights may be
+              several times brighter than white objects</p>
+            </dd>
+            <dt>
+              <span class="term">Linear (Clipped)</span>
+            </dt>
+            <dd>
+              <p>The code values in a linear file are linearly related to
+              the relative luminance in the original scene. Values above the
+              reference white point are clipped. In most cases, such files are
+              created by converting film scans. Usual file formats are 8 or 12
+              bit DPX, TIFF, TARGA, and others</p>
+              <p>The midscale brightness looks correct but specular
+              highlights are missing.</p>
+            </dd>
+          </dl>
+        </div><p>The linear versions of the reference image used in this
+      document are corrected for display on a monitor. In a gamma corrected
+      &ldquo;linear&rdquo; file the resulting monitor luminance - instead of the code
+      values - is linearly related to the original scene.</p><p><a id="zzoverview"></a>A <a href="zzmetric.html" target="_top">pictorial overview</a> is presented here.
+      Another overview summarizes the <a href="zzoverview.html" target="_top">signal
+      processing in the DI work flow</a>.</p>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id597832"></a>A.4.&nbsp;Color Encoding in Digital Files</h2>
+            </div>
+          </div>
+        </div></div><p>The colors encoded in video files are determined by the primary
+      colors of the display on which the image is displayed; those primary
+      colors are standardized by international organizations. The
+      aforementioned ITU-R BT.709 for example, defines the colors of a studio
+      HDTV display with small tolerances. Therefore, a video image displayed
+      on different monitors, even in different facilities, looks the same - if
+      the displays have been calibrated according to standard.</p><p>For log encoded Cineon or DPX files it is not possible to define a
+      standard display. That is for the same reasons as multiple prints from
+      the same negative may not look the same. The printer lights are
+      different, the results of film laboratories differ or another print film
+      stock has been used. The negative, and its digital scan as well, is not
+      the final image.</p>
+    </div>
+    <div class="copyright"><hr/>&copy; 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="ch07.html">Prev</a>&nbsp;</td>
+          <td width="20%" align="center">&nbsp;</td>
+          <td width="40%" align="right">&nbsp;<a accesskey="n" href="apb.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top">&nbsp;</td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top">&nbsp;</td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 22:18:29 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:34:23 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.596
+  exclusion.robots: 0.068
+  exclusion.robots.policy: 0.056
+  esindex: 0.008
+  cdx.remote: 22.253
+  LoadShardBlock: 59.836 (3)
+  PetaboxLoader3.datanode: 69.175 (4)
+  load_resource: 96.916
+  PetaboxLoader3.resolve: 82.493
+  nav: 0.283 (6)
+-->

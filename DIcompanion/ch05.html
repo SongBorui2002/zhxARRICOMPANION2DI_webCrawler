@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    
+    <title>Chapter 5. Digital Display Devices</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="ch04.html" title="Chapter 4. Recording"/>
+    <link rel="next" href="ch06.html" title="Chapter 6. Color Processing"/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="ch04.html">Prev</a> </td>
+          <th width="60%" align="center"> </th>
+          <td width="20%" align="right"> <a accesskey="n" href="ch06.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="chapter" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="digitaldisplay"></a>Chapter 5. Digital Display Devices</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="monitor"></a>5.1. CRT Monitors</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="monlinear"></a>
+              <p class="title">
+                <b>Figure 5.1. Characteristic curve of CRT monitor as linear plot.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="monlinear.html" class="figure"><img src="proxy/monlinear.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>In a linear plot one can not see a difference
+            between the interpolated measurements (black line) and the
+            theoretical gamma curve (green line).</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="monlog"></a>
+              <p class="title">
+                <b>Figure 5.2. Characteristic curve of CRT monitor as logarithmic
+          plot.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="monlog.html" class="figure"><img src="proxy/monlog.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The black line is the optimal transfer curve while
+            the gray line shows the influence of 0.5% flare. The green line is
+            the “gamma curve”, which becomes a straight line in a log
+            plot.</p>
+                </div>
+              </div>
+            
+          </div></div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594318"></a>General Characteristics</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594326" class="indexterm"></a><a id="id594335" class="indexterm"></a>In the CRT (cathode-ray tube) of a computer or video
+        monitor an electron beam moves back and forth across the back of the
+        screen. Each time the beam makes a pass across the screen, it lights
+        up phosphor dots (pixels) on the inside of the glass tube, thereby
+        illuminating the active portions of the screen. By drawing many such
+        lines from the top to the bottom of the screen, it creates an entire
+        image. A color CRT uses three electron guns which activate red
+        light-emitting, green light-emitting, and blue light-emitting
+        phosphors.</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594362"></a>Characteristic Curve</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594370" class="indexterm"></a><a id="id594383" class="indexterm"></a>The output of the electron gun is not linearly related
+        to the monitor signal. The relation is a power law where the exponent
+        is known as “gamma”, see <a href="ch05.html#monlinear" title="Figure 5.1. Characteristic curve of CRT monitor as linear plot.">Figure 5.1</a>. The gamma value
+        for monitors is typically around 2.4. Some mathematical background is
+        explained at <a href="ch05.html#gamma" title="Gamma">the end</a> of this
+        section.</p>
+          <p>The usual display of the transfer curve with linear units
+        conceals some of the details in the lower values. Looking at the plot
+        with log units in <a href="ch05.html#monlog" title="Figure 5.2. Characteristic curve of CRT monitor as logarithmic
+          plot.">Figure 5.2</a>, you see that the curve is
+        bent at lower signal levels. The CRT can not produce an absolute
+        black, even when the driver signal drops to zero some electrons are
+        emitted from the gun.</p>
+          <p><a id="id594443" class="indexterm"></a>The characteristic curve of the CRT is found by
+        measuring the luminance of single gray patches with increasing
+        intensity. From the logarithmic plot one could assume that the CRT can
+        display an image with a contrast of 1000:1. As with film projectors we
+        have to consider viewing flare, though. It is caused by stray light
+        reflected from the monitor’s glass faceplate and by internal
+        reflections in the tube. Again, the flare may be small in linear terms
+        (0.5 to 1.0%), but the visual impact of the effect is much better
+        presented in logarithmic scales, as in <a href="ch05.html#monlog" title="Figure 5.2. Characteristic curve of CRT monitor as logarithmic
+          plot.">Figure 5.2</a>.</p>
+          <div class="tip">
+            <p>To judge the performance of an image display device it is
+          always preferable to look at a logarithmic plot of the
+          characteristic curve.</p>
+          </div>
+          
+          
+          <div class="sect3" lang="en" xml:lang="en">
+            <div class="titlepage">
+              <div>
+                <div>
+                  <h4 class="title"><a id="gamma"></a>Gamma</h4>
+                </div>
+              </div>
+            </div>
+            <p><a id="id594584" class="indexterm"></a>It was stated earlier that gamma is the straight line
+          of the characteristic curve of negative film. Now, gamma is
+          described as an exponent. The reason for this difference is that the
+          characteristic film curve is a log-log plot (density vs. log
+          exposure), while the transfer curve of monitors is usually displayed
+          with linear units (luminance vs. driver signal). A power equation
+          with linear units like</p>
+            <p class="formula"><span class="item">luminance</span> =
+          <span class="item">signal</span> ^ <span class="item">gamma</span></p>
+            <p>becomes a linear equation with log units</p>
+            <p class="formula">log(<span class="item">luminance</span>) =
+          log(<span class="item">signal</span>) * <span class="item">gamma</span></p>
+          </div>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id594661"></a>5.2. DLP Projectors</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="dlplog"></a>
+              <p class="title">
+                <b>Figure 5.3. Characteristic curve of DLP projector as logarithmic
+          plot.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="dlplog.html" class="figure"><img src="proxy/dlplog.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The characteristic curve of a DLP is similar to the
+            curve of a CRT monitor. Again, the black line is the optimal
+            transfer curve while the gray line shows the influence of 0.5%
+            flare. The green line shows the “gamma” of the straight part of
+            the curve.</p>
+                </div>
+              </div>
+            
+          </div></div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594668"></a>General Characteristics</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594676" class="indexterm"></a><a id="id594685" class="indexterm"></a><a id="id594698" class="indexterm"></a>DLP is the abbreviation for Digital Light Processing, a
+        new technology developed by Texas Instruments used for projecting
+        images onto a large screen for presentations. DLP uses tiny mirrors
+        housed on a special microchip called a Digital Micromirror Device
+        (DMD).</p>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594720"></a>Characteristic Curve</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594728" class="indexterm"></a><a id="id594741" class="indexterm"></a>Digital projectors are quite adjustable in their
+        characteristics. The Digital Cinema Initiative (DCI) recommends to run
+        the projector with a gamma of 2.6. The characteristic curve of a DLP
+        tuned to this recommendation is similar to the curve of a CRT monitor.
+        Compare <a href="ch05.html#dlplog" title="Figure 5.3. Characteristic curve of DLP projector as logarithmic
+          plot.">Figure 5.3</a> with <a href="ch05.html#monlog" title="Figure 5.2. Characteristic curve of CRT monitor as logarithmic
+          plot.">Figure 5.2</a>.</p>
+          
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id594820"></a>5.3. Displaying Images</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="viewlut"></a>
+              <p class="title">
+                <b>Figure 5.4. Transfer curve for print film contrast simulation on CRT
+          monitor.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="viewlut.html" class="figure"><img src="proxy/viewlut.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This transfer curve renders a DPX image on a CRT
+            monitor that has the grayscale characteristic depicted in <a href="ch05.html#monlog" title="Figure 5.2. Characteristic curve of CRT monitor as logarithmic
+          plot.">Figure 5.2</a> to match a projected print of the negative.
+            </p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="scene2digital_linclip"></a>
+              <p class="title">
+                <b>Figure 5.5. Linear luminance encoding clipped above reference
+          white.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scene2digital_linclip.html" class="figure"><img src="proxy/scene2digital_linclip.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This is still the only display mode or, even worse,
+            conversion offered by some image processing software for
+            Cineon/DPX files.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="linclip"></a>
+              <p class="title">
+                <b>Figure 5.6. Scene in linear luminance encoding clipped above reference
+          white.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="linclip.html" class="figure"><img src="proxy/linclip.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The image is gamma corrected for display on CRT
+            monitor.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="itu709"></a>
+              <p class="title">
+                <b>Figure 5.7. ITU-R BT.709 transfer curve.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="itu709.html" class="figure"><img src="proxy/itu709.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The overall shape is a compensation for the
+            characteristic curve of a CRT monitor, but the ITU function is not
+            simply a mathematical inverse of the monitor
+            characteristic.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="video"></a>
+              <p class="title">
+                <b>Figure 5.8. Broadcast system transfer curve.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="video.html" class="figure"><img src="proxy/video.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This is the “print-through curve” of the broadcast
+            system. The black curve shows the relation between scene luminance
+            and monitor luminance, the gray curve reflects the influence of
+            0.5% viewing flare. The thin straight line is the unity
+            slope.</p>
+                  <p>A digital projector has a higher gamma than a
+            monitor because projected images in a dark surround need another
+            characteristic than images viewed in a dim surround. The system
+            transfer function resulting from using a DLP projector instead of
+            a monitor is shown in the blue curve.</p>
+                </div>
+              </div>
+            
+          </div></div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id594827"></a>Grayscale Matching</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id594835" class="indexterm"></a>Since the characteristic curves of print film and
+        monitor are known, one can calculate a transfer curve, which produces
+        a good match between the former and the latter. The result is
+        illustrated in <a href="ch05.html#viewlut" title="Figure 5.4. Transfer curve for print film contrast simulation on CRT
+          monitor.">Figure 5.4</a>. Displaying Cineon/DPX scans
+        from a negative with this curve brings out images with grayscale
+        characteristics matched to a projected print from the same negative.
+        More has to be done to achieve a good color match as well, this will
+        be the topic of the <a href="ch06.html" title="Chapter 6. Color Processing">next chapter</a>.</p>
+          
+          <p>Not surprisingly, the curve shows the same non-linear
+        characteristics as the curve of print film displayed in <a href="ch02.html#poscurve" title="Figure 2.7. Characteristic curve of print film.">Figure 2.7</a>. Is this curve only an artifact of the motion
+        picture system? Can we abandon this transfer function once Digital
+        Cinema has replaced traditional print release?</p>
+          <p>A display of a photographed scene on a monitor or on a digital
+        projector has to deal with the following conditions.</p>
+          <div class="orderedlist">
+            <ol type="1">
+              <li>
+                <p><a id="id594954" class="indexterm"></a>Viewing flare will reduce the maximum display
+            contrast.</p>
+              </li>
+              <li>
+                <p>Because flare light generally is white, its addition will
+            also reduce the saturation of colors.</p>
+              </li>
+              <li>
+                <p>The absolute luminance level of the display will be lower
+            than in the original scene. As explained before this results in
+            lower perceived luminance contrast and colorfulness.</p>
+              </li>
+              <li>
+                <p><a id="id594992" class="indexterm"></a>Lateral brightness adaptation in a dark or dim
+            surround will reduce the perceived contrast as well.</p>
+              </li>
+            </ol>
+          </div>
+          <p>To compensate for the conditions 2 to 4, a higher midtone gamma
+        must be used. But at the same time the viewing flare constrains the
+        display contrast to a range which is typically lower than in the
+        photographed scene.</p>
+          <p><a id="id595021" class="indexterm"></a>So there are three choices.</p>
+          <div class="orderedlist">
+            <ol type="i">
+              <li>
+                <p>Map the original scene contrast linearly into the display.
+            If one wants to keep the specular highlights, the resulting image
+            looks much too dark as was already seen in <a href="ch03.html#linfull" title="Figure 3.12. Scene in linear luminance encoding (full range).">Figure 3.12</a>.</p>
+              </li>
+              <li>
+                <p>Transfer the scene contrast with a higher gamma while
+            clipping at the reference white point; the result is shown in
+            <a href="ch05.html#linclip" title="Figure 5.6. Scene in linear luminance encoding clipped above reference
+          white.">Figure 5.6</a>. The midscale brightness looks correct
+            but compared with <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a> it has flat shadows
+            and the specular highlights are missing.</p>
+              </li>
+              <li>
+                <p>Apply a shadow and highlight compression preserving some of
+            the differences in the lower and upper end of the tonal scale.
+            This is the S-shaped transfer function of the motion picture
+            system.</p>
+              </li>
+            </ol>
+          </div>
+          <p>It is a common misconception to think of the S-shaped transfer
+        function of photographic systems as a result of chemical limitations.
+        No matter if the scene was photographed on film or with a digital
+        camera and regardless of the encoding the optimum reproduction
+        characteristics are highly nonlinear.</p>
+          
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id595189"></a>Transfer Curve in Broadcast System</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id595197" class="indexterm"></a><a id="id595206" class="indexterm"></a><a id="id595219" class="indexterm"></a>The television broadcast system is not one-to-one with
+        the original scene either. The recommendation ITU-R BT.709 specifies
+        the encoding of luminance values with a power function where the gamma
+        value is 0.45, see <a href="ch05.html#ituformula" title="ITU-R BT.709 transfer curve">below</a>. A video
+        camera according to this standard outputs RGB values which are related
+        to the scene luminance as shown in <a href="ch05.html#itu709" title="Figure 5.7. ITU-R BT.709 transfer curve.">Figure 5.7</a>. This is
+        a compensation for the characteristic curve of a CRT monitor, but the
+        ITU function is not simply a mathematical inverse of the monitor
+        characteristic. The resulting transfer function, when the camera
+        signal is viewed on a broadcast monitor, looks like <a href="ch05.html#video" title="Figure 5.8. Broadcast system transfer curve.">Figure 5.8</a> <a id="id595270" class="indexterm"></a>. It has a non-linear shadow compression and the gamma
+        value is greater than one. To some degree the higher gamma is a
+        compensation for viewing flare. Although the gray curve, where a flare
+        of 0.5% was assumed, still has a midscale slope of approx. 1.2.</p>
+          <p>The ITU function is derived from experience with broadcast video
+        cameras that have been adjusted by skilled camera operators such that
+        excellent quality video images are produced. This experience shows
+        that a video image needs a higher-than-one gamma to be judged as a
+        good reproduction of the scene. This can be explained by the same
+        effects as before: lower luminance and lateral brightness adaptation.
+        Since video images are normally viewed in a dim surround, the system
+        gamma is lower than in motion picture film, which is viewed in a dark
+        surround. Also, the standard video system is not designed to capture
+        highlights above the reference white point.</p>
+          
+          
+          <div class="sect3" lang="en" xml:lang="en">
+            <div class="titlepage">
+              <div>
+                <div>
+                  <h4 class="title"><a id="ituformula"></a>ITU-R BT.709 transfer curve</h4>
+                </div>
+              </div>
+            </div>
+            <p>The formula is taken from the recommendation ITU-R BT.709 by
+          the International Television Union.</p>
+            <p class="formula"><span class="item">signal</span> = 1.099 *
+          <span class="item">rel. luminance</span> ^ 0.45 – 0.099</p>
+            <p>For relative luminance levels below 0.018:</p>
+            <p class="formula"><span class="item">signal</span> = 4.5 *
+          <span class="item">rel. luminance</span></p>
+          </div>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id595446"></a>5.4. Summary</h2>
+            </div>
+          </div>
+        </div></div><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>CRT monitors have a non-linear characteristic, known as a
+          gamma curve. A simple power function, however, does not give an
+          accurate description of the monitor performance at low luminance
+          values.</p>
+            </li>
+            <li>
+              <p>DLP projectors are made to have a characteristic curve similar
+          to CRT monitors; the gamma value is greater to compensate for the
+          viewing conditions in a dark projection room.</p>
+            </li>
+            <li>
+              <p>For an optimal reproduction of a photographed scene having a
+          large contrast on a digital display an S-shaped transfer function is
+          needed.</p>
+            </li>
+            <li>
+              <p>The television broadcast system is not one-to-one with the
+          original scene.</p>
+            </li>
+          </ul>
+        </div>
+    </div>
+    <div class="copyright"><hr/>© 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="ch04.html">Prev</a> </td>
+          <td width="20%" align="center"> </td>
+          <td width="40%" align="right"> <a accesskey="n" href="ch06.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top"> </td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top"> </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 22:45:07 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:33:50 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.938
+  exclusion.robots: 0.077
+  exclusion.robots.policy: 0.064
+  esindex: 0.012
+  cdx.remote: 13.911
+  LoadShardBlock: 60.821 (3)
+  PetaboxLoader3.datanode: 56.994 (4)
+  PetaboxLoader3.resolve: 193.574 (2)
+  load_resource: 192.837
+  nav: 0.253 (6)
+-->

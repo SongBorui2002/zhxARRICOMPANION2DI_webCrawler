@@ -1,0 +1,864 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    
+    <title>Chapter 3. Scanning</title>
+    <link rel="stylesheet" href="booksidebar.css" type="text/css"/>
+    <meta name="generator" content="DocBook XSL Stylesheets V1.68.1"/>
+    <link rel="start" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="up" href="index.html" title="The ARRI Companion to Digital Intermediate"/>
+    <link rel="prev" href="ch02.html" title="Chapter 2. Motion Picture Film"/>
+    <link rel="next" href="ch04.html" title="Chapter 4. Recording"/>
+  </head>
+  <body>
+ 
+    <div id="booktitle">ARRI COMPANION TO DI</div>
+    <div class="navheader">
+      <table width="100%" summary="Navigation header">
+        <tr>
+          <td width="20%" align="left"><a accesskey="p" href="ch02.html">Prev</a> </td>
+          <th width="60%" align="center"> </th>
+          <td width="20%" align="right"> <a accesskey="n" href="ch04.html">Next</a></td>
+        </tr>
+      </table>
+      <hr/>
+    </div>
+    <div class="chapter" lang="en" xml:lang="en">
+      <div class="titlepage">
+        <div>
+          <div>
+            <h2 class="title"><a id="scanning"></a>Chapter 3. Scanning</h2>
+          </div>
+        </div>
+      </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id591838"></a>3.1. General Concepts</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+            
+              <a id="image2k4k"></a>
+              <p class="title">
+                <b>Figure 3.1. Comparison between 2K and 4K resolution.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="image2k4k.html" class="figure"><img src="proxy/image2k4k.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>Both images are enlarged portions scaled to the
+            same size. The 4K image on the right hand side displays more
+            visible details and appears to be sharper than the 2K image on the
+            left. Although, viewed in a projection, the differences may be
+            less noticeable.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="alias"></a>
+              <p class="title">
+                <b>Figure 3.2. Aliasing in digital image.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="alias.html" class="figure"><img src="proxy/alias.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>Both images were down-sampled from a higher
+            resolution. To make the effect more visible, an enlarged portion
+            is shown. A proper digital filter was used for the upper image and
+            it does not show aliasing. In the lower image no filtering was
+            applied producing an edgy structure in the diagonal lines.
+            Aliasing can also increase the noise or grain in an image as shown
+            in the enlarged face.</p>
+                  <p>In scanning, the original film
+            image would represent the higher resolution image that is sampled
+            at a lower rate. Without filtering similar effects could occur.
+            </p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="bitdepth"></a>
+              <p class="title">
+                <b>Figure 3.3. Grayscale gradient in different bit depths.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="bitdepth.html" class="figure"><img src="proxy/bitdepth.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The upper grayscale is encoded in 8 bits, which
+            gives 256 levels. more than the eye can differentiate. With each
+            bit less the number of levels is halved. The visual effect seen in
+            the lower bit depths is called <span class="emphasis"><em>banding</em></span> or
+            <span class="emphasis"><em>contouring</em></span>. You may have to view the full
+            size version of the image to see the effect.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="bitdepth_color"></a>
+              <p class="title">
+                <b>Figure 3.4. Color processing in different bit depths.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="bitdepth_color.html" class="figure"><img src="proxy/bitdepth_color.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>Digital scans stand at the beginning of the post
+            production process. Color processing may make banding visible
+            where the tonal variation of the original image appears to be
+            smooth. The image color gradient on the left hand side is the
+            original image in this example. It is manipulated with some
+            typical tools in digital color correction (gradation curves). The
+            second image shows the result of a 16 bit processing, while the
+            last image is the result of the same process carried out in 8 bit.
+            </p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="cineon"></a>
+              <p class="title">
+                <b>Figure 3.5. Encoding of negative densities in the Cineon/DPX file
+          format.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="cineon.html" class="figure"><img src="proxy/cineon.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The DPX file is simply a linear encoding of
+            negative densities. See <a href="ch03.html#logcv" title="Table 3.1. Relation of negative densities and 10 bit log code
+          values.">Table 3.1</a> for the code
+            values of the marked points.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="scan_log"></a>
+              <p class="title">
+                <b>Figure 3.6. Scene in log density encoding.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scan_log.html" class="figure"><img src="proxy/scan_log.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This is the DPX scan that was used to produce <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>. It is displayed as it is, without gamma
+            correction.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="markers"></a>
+              <p class="title">
+                <b>Figure 3.7. Specific tonal values in the sample image.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="markers.html" class="figure"><img src="proxy/markers.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The numbers display the relative log exposure in
+            stops (top line), the relative linear exposure, and, in the bottom
+            line, the resulting code value in a Cineon/DPX scan of the
+            negative.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="histo"></a>
+              <p class="title">
+                <b>Figure 3.8. The histogram of the log encoded sample image.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="histo.html" class="figure"><img src="proxy/histo.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The number of pixels towards the minimum and
+            maximum code values is zero. The range of tonal values is
+            continuous without gaps.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="histogaps"></a>
+              <p class="title">
+                <b>Figure 3.9. Histogram showing gaps.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="histogaps.html" class="figure"><img src="proxy/histogaps.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>This is an artificially produced example. A
+            histogram of a color corrected image may show gaps, but the raw
+            scan should have a continuous variation of tonal
+            values.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="scanner"></a>
+              <p class="title">
+                <b>Figure 3.10. Relation between film transmittance and sensor
+          signal.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scanner.html" class="figure"><img src="proxy/scanner.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The digital image sensor in a scanner “sees“ the
+            transmittance of the negative. Note that the transmittance
+            decreases with the exposure.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="scannerlin2log"></a>
+              <p class="title">
+                <b>Figure 3.11. Relation between sensor signal and log encoding.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scannerlin2log.html" class="figure"><img src="proxy/scannerlin2log.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>A sensor with more than 14 bit quantization is
+            needed to produce the desired resolution of 1/500 log D over the
+            entire density range.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="linfull"></a>
+              <p class="title">
+                <b>Figure 3.12. Scene in linear luminance encoding (full range).</b>
+              </p>
+              <div class="mediaobject">
+                <a href="linfull.html" class="figure"><img src="proxy/linfull.jpg" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The image is gamma corrected for display on a
+            monitor, otherwise it would appear even darker.</p>
+                  
+                </div>
+              </div>
+            
+          
+            
+              <a id="scene2digital_linfull"></a>
+              <p class="title">
+                <b>Figure 3.13. Linear encoding of scene luminance in 16 bit code
+          values.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scene2digital_linfull.html" class="figure"><img src="proxy/scene2digital_linfull.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The 90% white point is mapped to 1/16 of the
+            maximum code value giving the headroom that is needed to represent
+            the highlights.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="scene2digital_log"></a>
+              <p class="title">
+                <b>Figure 3.14. Encoding of log scene luminance in 10 bit code
+          values.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scene2digital_log.html" class="figure"><img src="proxy/scene2digital_log.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>Since the DPX file is a linear encoding of negative
+            densities, it is also a linear encoding of log scene
+            luminance.</p>
+                </div>
+              </div>
+            
+          
+            
+              <a id="scene2digital_lin"></a>
+              <p class="title">
+                <b>Figure 3.15. Relation between scene luminance and scanner sensor
+          signal.</b>
+              </p>
+              <div class="mediaobject">
+                <a href="scene2digital_lin.html" class="figure"><img src="proxy/scene2digital_lin.png" alt="Click to see enlarged figure"/></a>
+                <div class="caption">
+                  <p>The sensor code values represent transmittance of
+            negative film, which is not linearly related to scene
+            luminance.</p>
+                </div>
+              </div>
+            
+          </div></div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id591845"></a>Spatial Resolution</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id591853" class="indexterm"></a>Scanning resolution is one key issue when it comes to
+        scanner performance. Many tests and demonstrations have been done to
+        show the ultimate resolution of film. Most scanning is currently
+        carried out at 2K resolution, i.e. the image is sampled with 2048
+        pixels per line. For comparison, HDTV has 1920 pixels per line. 4K
+        (4096 pixels per line) scans are sometimes performed for VFX, and some
+        productions, <em class="citetitle">Spider Man 2</em> for example, have
+        been done entirely in this format. Looking at the digital files in
+        <a href="ch03.html#image2k4k" title="Figure 3.1. Comparison between 2K and 4K resolution.">Figure 3.1</a>, a 4K scan definitely contains more
+        details than a 2K scan. The trade-offs are scanning time per frame,
+        data transfer times, and processing costs.</p>
+          
+          <p><a id="id591919" class="indexterm"></a>Care needs to taken that no aliasing appears in the
+        scans. In digital imaging, aliasing is a term used when patterns are
+        created in an image that were not in the original. It can be avoided
+        by resampling to a lower spatial resolution with a digital filter or
+        by an optical filter. Optical anti-aliasing filter, however, tend to
+        produce less sharp images.</p>
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id591995"></a>Dynamic Range</h3>
+              </div>
+            </div>
+          </div>
+          <p>Dynamic range is the other key issue, meaning the scanner needs
+        to capture the entire density range of the negative. Even though this
+        may contain information that will not be shown in the final image, it
+        gives headroom to change the dynamics of a shot to fit creative
+        requirements.</p>
+          <p><a id="id592006" class="indexterm"></a><a id="id592015" class="indexterm"></a><a id="id592024" class="indexterm"></a>Together with dynamic range comes the question of
+        quantization. A scanner has to translate the continuous range of
+        densities in a negative into discrete digital numbers. The
+        <span class="emphasis"><em>bit depth</em></span> or <span class="emphasis"><em>number of bits per
+        channel</em></span> determines how many levels can be encoded. Usage of
+        8 bits results in 256 levels, a number generally considered too low
+        for negative film scanning. One needs more than 100 levels to produce
+        a perfectly smooth tonal scale. Lower quantization breaks graduated
+        colors into visible blocks. The effect is called
+        <span class="emphasis"><em>banding</em></span> or <span class="emphasis"><em>contouring</em></span> and is
+        illustrated in <a href="ch03.html#bitdepth" title="Figure 3.3. Grayscale gradient in different bit depths.">Figure 3.3</a> and <a href="ch03.html#bitdepth_color" title="Figure 3.4. Color processing in different bit depths.">Figure 3.4</a>. Color processing may make banding visible
+        where the tonal variation of the original image appears to be smooth.
+        Therefore, scans with a higher bit depth than 8 bits are needed as
+        source for the color correction.</p>
+          
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id592199"></a>Cineon/DPX Format</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id592207" class="indexterm"></a><a id="id592216" class="indexterm"></a><a id="id592225" class="indexterm"></a>A commonly used file format for film scans is the Cineon
+        or DPX format. It uses 10 bits per channel, which equals 1024 levels,
+        and linearly encodes the densities of the negative above base as shown
+        in <a href="ch03.html#cineon" title="Figure 3.5. Encoding of negative densities in the Cineon/DPX file
+          format.">Figure 3.5</a>. One code value in the DPX file
+        represents 1/500 log D. A look at <a href="ch03.html#logcv" title="Table 3.1. Relation of negative densities and 10 bit log code
+          values.">Table 3.1</a> reveals
+        that the base density of the negative is encoded as 95 rather than
+        zero. That happens for the same reason an IN is about 0.2 log D
+        heavier than the original negative (see <a href="ch02.html#imedcurve" title="Characteristic Curve">the section called “Characteristic Curve”</a>).
+        Recording the Cineon image on intermediate film results in a digital
+        IN, where the densities are shifted by 0.19 log D. More information
+        about the Cineon and DPX format is given in the <a href="apa.html" title="Appendix A. File Formats">appendix</a>.</p>
+          
+          <p><a href="ch03.html#scan_log" title="Figure 3.6. Scene in log density encoding.">Figure 3.6</a> displays the <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">sample image</a> in log encoding. <a href="ch03.html#markers" title="Figure 3.7. Specific tonal values in the sample image.">Figure 3.7</a> shows 5 enlarged portions of the image together
+        with the code values from the scan of the negative. A DPX file
+        presents a positive image but otherwise it keeps the characteristic of
+        a negative. One could regard it as the digital version of an
+        interpositive. It looks “flat”, the blacks are too high, and the
+        whites are to low since the additional tonal values below and above
+        are linearly encoded as well. Like film negatives, Cineon/DPX images
+        are not meant to be judged by the human eye.</p>
+          <p><a id="id592367" class="indexterm"></a>Nevertheless, a scanner operator or colorist has to
+        examine the scans. Since a film scanner applies no color correction,
+        the scan may not look neutral. The midtones may not necessarily sit
+        around a code value of 470 because some cinematographers prefer to
+        overexpose the negative by one or two stops. Examine the histogram in
+        <a href="ch03.html#histo" title="Figure 3.8. The histogram of the log encoded sample image.">Figure 3.8</a>. It shows the relative frequency of the code
+        values in the sample image. The number of pixels towards the lower and
+        upper limit of the range is zero. A DPX image with a significant
+        number of pixels having a value of 0 or 1023 is most likely the result
+        of a misalignment of the scanner. Also, there should be no gaps in the
+        histogram. Natural images always have a continuous variation of tonal
+        values. Remember to display the histogram 1024 pixels wide to
+        recognize any gaps. <a href="ch03.html#histogaps" title="Figure 3.9. Histogram showing gaps.">Figure 3.9</a> gives an example of a
+        histogram showing missing code values in the higher densities.</p>
+          
+          
+          <div class="striped">
+            <a id="logcv"></a>
+            <p class="title">
+              <b>Table 3.1. Relation of negative densities and 10 bit log code
+          values.</b>
+            </p>
+            <table summary="Relation of negative densities and 10 bit log code
+          values." border="1">
+              <colgroup>
+                <col align="left"/>
+                <col align="right"/>
+                <col align="right"/>
+              </colgroup>
+              <thead>
+                <tr>
+                  <th align="center">Label</th>
+                  <th align="center">Density Above Base</th>
+                  <th align="center">Log Code Value (10 Bit)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td align="left">D-Min[1]</td>
+                  <td align="right">0.00</td>
+                  <td align="right">95</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.01</td>
+                  <td align="right">102</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.02</td>
+                  <td align="right">107</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.05</td>
+                  <td align="right">122</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.11</td>
+                  <td align="right">151</td>
+                </tr>
+                <tr class="evenrow">
+                  <td class="blackmarker" align="left">2% Gray [2]</td>
+                  <td align="right">0.17</td>
+                  <td align="right">180</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.23</td>
+                  <td align="right">212</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.30</td>
+                  <td align="right">244</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.36</td>
+                  <td align="right">277</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.43</td>
+                  <td align="right">309</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.49</td>
+                  <td align="right">341</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.56</td>
+                  <td align="right">373</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.62</td>
+                  <td align="right">406</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.69</td>
+                  <td align="right">438</td>
+                </tr>
+                <tr>
+                  <td class="graymarker" align="left">18% Gray [3]</td>
+                  <td align="right">0.75</td>
+                  <td align="right">470</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.81</td>
+                  <td align="right">501</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">0.87</td>
+                  <td align="right">531</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">0.93</td>
+                  <td align="right">562</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.00</td>
+                  <td align="right">593</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.06</td>
+                  <td align="right">624</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.12</td>
+                  <td align="right">654</td>
+                </tr>
+                <tr class="evenrow">
+                  <td class="whitemarker" align="left">90% White [4]</td>
+                  <td align="right">1.18</td>
+                  <td align="right">685</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.24</td>
+                  <td align="right">716</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.30</td>
+                  <td align="right">746</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.36</td>
+                  <td align="right">777</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.43</td>
+                  <td align="right">808</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.49</td>
+                  <td align="right">839</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.55</td>
+                  <td align="right">869</td>
+                </tr>
+                <tr>
+                  <td align="left">D-Max [5]</td>
+                  <td align="right">1.61</td>
+                  <td align="right">900</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.67</td>
+                  <td align="right">931</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.73</td>
+                  <td align="right">961</td>
+                </tr>
+                <tr class="evenrow">
+                  <td align="left"> </td>
+                  <td align="right">1.79</td>
+                  <td align="right">992</td>
+                </tr>
+                <tr>
+                  <td align="left"> </td>
+                  <td align="right">1.86</td>
+                  <td align="right">1023</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="tablecaption">Each line in the table corresponds to an
+        exposure increment of one third stop. The numbers in the column titled
+        “Label“ refer to the markers in <a href="ch01.html#imagemark" title="Figure 1.1. Scene rendered for monitor display.">Figure 1.1</a>. Enlarged
+        portions of the marked areas are displayed in <a href="ch03.html#markers" title="Figure 3.7. Specific tonal values in the sample image.">Figure 3.7</a>.</p>
+          
+          
+          <div class="tip">
+            <p>An important precondition for correctly scanning a negative is
+          the <span class="emphasis"><em>base calibration</em></span> of the scanner. The
+          intensity of the light source in the scanner must be adjusted
+          accordingly to the density of the clear base of the film. Otherwise,
+          parts of the information in the shadows (if the light intensity is
+          too high) or in the highlights (if the light intensity is too low)
+          could be lost in the scan.</p>
+          </div>
+          <div class="sect3" lang="en" xml:lang="en">
+            <div class="titlepage">
+              <div>
+                <div>
+                  <h4 class="title"><a id="id593182"></a>Conversion between negative density and Cineon/DPX code
+          values</h4>
+                </div>
+              </div>
+            </div>
+            <p class="formula"><span class="item">DPX code value</span> =
+          95 + 500 * <span class="item">density above base</span></p>
+            <p class="formula"><span class="item">density above base</span>
+          = <span class="item">DPX code value</span> / 500 - 0.19</p>
+          </div>
+          <div class="sect3" lang="en" xml:lang="en">
+            <div class="titlepage">
+              <div>
+                <div>
+                  <h4 class="title"><a id="id593227"></a>Relation between exposure and Cineon/DPX code values</h4>
+                </div>
+              </div>
+            </div>
+            <p>In the scan of a negative film, 90 code values equal a change
+          of exposure by one stop, assuming the negative has a gamma of
+          0.6.</p>
+          </div>
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id593243"></a>Image Formation</h3>
+              </div>
+            </div>
+          </div>
+          <p>Most film scanners use a CCD (charge coupled device) or a CMOS
+        (complementary metal oxide semiconductor) element as image sensor.
+        Both types of imagers convert light into electric charge and process
+        it into electronic signals. The response of both sensors is related to
+        the transmittance of the film. However, the important photographic
+        quantity is the density.</p>
+          <p>Although one can easily convert transmittance to density, there
+        is a difficulty. The conversion function is very steep at high
+        opacity/density values, as shown in <a href="ch03.html#scannerlin2log" title="Figure 3.11. Relation between sensor signal and log encoding.">Figure 3.11</a>.
+        Therefore, more code values or more bits are needed in the sensor
+        output than in the final file format, the film transmittance must be
+        sampled with a higher quantization than the density.</p>
+          
+          
+        </div><div class="sect2" lang="en" xml:lang="en">
+          <div class="titlepage">
+            <div>
+              <div>
+                <h3 class="title"><a id="id593352"></a>Linear Image Formats</h3>
+              </div>
+            </div>
+          </div>
+          <p><a id="id593360" class="indexterm"></a>Some people prefer to work with linearly encoded images
+        instead of the Cineon/DPX format. Confusingly, there are at least
+        three different types of encoding referred to as “linear”.</p>
+          <div class="itemizedlist">
+            <ul type="disc">
+              <li>
+                <p>Video images which can be properly displayed on a video
+            monitor without any additional transformation. Video images are
+            not linear, however. First, they need to be gamma corrected as
+            will be explained in <a href="ch05.html#monitor" title="5.1. CRT Monitors">Section 5.1</a>. Second, one must
+            introduce some shadow and highlight compression to display a
+            natural scene on a monitor.</p>
+              </li>
+              <li>
+                <p>A linear encoding of the (linear) scene luminance. One can
+            invert the characteristic curve of a negative assuming normal
+            exposure and an average film gamma of 0.6 (the formula is given
+            <a href="ch03.html#log2lin" title="Conversion of DPX code values to relative scene
+          luminance">below</a>). While this encoding is
+            useful for integration of computer rendered elements, it is, like
+            DPX images, not easily viewable. <a href="ch03.html#scene2digital_linfull" title="Figure 3.13. Linear encoding of scene luminance in 16 bit code
+          values.">Figure 3.13</a> shows the placement of the
+            reference tonal values. The white point is mapped at 1/16 of the
+            maximum code value and accordingly, the image in <a href="ch03.html#linfull" title="Figure 3.12. Scene in linear luminance encoding (full range).">Figure 3.12</a> looks much too dark if displayed without any
+            further means of correction. Since most of the code values are
+            used to record the highlight information, a linear image needs
+            more bits to produce the same detailed shadow representation as a
+            log encoded image.</p>
+              </li>
+              <li>
+                <p>Some scanners, the ARRISCAN for example, allow one to save
+            the linear sensor image. Looking at <a href="ch03.html#scene2digital_lin" title="Figure 3.15. Relation between scene luminance and scanner sensor
+          signal.">Figure 3.15</a>, one sees the code values are not
+            linearly related to the scene luminance because they represent the
+            transmittance of negative film.</p>
+              </li>
+            </ul>
+          </div>
+          
+          <p>Although it is not regarded as “linear” the DPX format is
+        actually a linear representation of log scene luminance, compare <a href="ch03.html#scene2digital_linfull" title="Figure 3.13. Linear encoding of scene luminance in 16 bit code
+          values.">Figure 3.13</a> with <a href="ch03.html#scene2digital_log" title="Figure 3.14. Encoding of log scene luminance in 10 bit code
+          values.">Figure 3.14</a>.</p>
+          
+          
+          
+          <div class="sect3" lang="en" xml:lang="en">
+            <div class="titlepage">
+              <div>
+                <div>
+                  <h4 class="title"><a id="log2lin"></a>Conversion of DPX code values to relative scene
+          luminance</h4>
+                </div>
+              </div>
+            </div>
+            <p class="formula"><span class="item">relative luminance</span>
+          = 10 ^ ( (<span class="item">dpx code value</span> – <span class="item">white point</span>) * 0.002 * <span class="item">negative gamma</span> )</p>
+            <p>Commonly, the <span class="item">negative gamma</span> is
+          assumed to be 0.6 and the <span class="item">white point</span>
+          is set to 685.</p>
+            <p>The result is relative luminance where the reference white is
+          placed at 1.0. To convert into a format like 16 bit TIFF the
+          luminance values are multiplied by 4095 leaving a headroom of 4
+          stops for the highlights. The resulting transfer curve is displayed
+          in <a href="ch03.html#scene2digital_linfull" title="Figure 3.13. Linear encoding of scene luminance in 16 bit code
+          values.">Figure 3.13</a> and <a href="ch03.html#linfull" title="Figure 3.12. Scene in linear luminance encoding (full range).">Figure 3.12</a> shows the sample image in this encoding.</p>
+            <p>
+              <a href="ch03.html#arriscan" title="3.2. ARRISCAN">Scroll to next
+          section.</a>
+            </p>
+          </div>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="arriscan"></a>3.2. ARRISCAN</h2>
+            </div>
+          </div>
+        </div><div class="figure-float">
+          
+            <a id="doubleexposure"></a>
+            <p class="title">
+              <b>Figure 3.16. Low and high image used in the ARRISCAN</b>
+            </p>
+            <div class="mediaobject">
+              <a href="doubleexposure.html" class="figure"><img src="proxy/doubleexposure.jpg" alt="Click to see enlarged figure"/></a>
+              <div class="caption">
+                <p>The upper right image is scanned with ten times more
+          light than the image on the left hand side. (If you are thinking the
+          order is reversed, remember that a negative image is scanned.) The
+          left image is shifted down by the equivalent of 1.0 log D, while the
+          right image is shifted up. The resulting images in the second row
+          are combined into one.</p>
+                
+              </div>
+            </div>
+          
+        </div></div><p>The ARRISCAN was introduced in 2004 and shows several features
+      distinguishing it from other film scanners.</p><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>Pin registered transport with full frame sensor. During the
+          image exposure film, gate, and sensor are locked into position. This
+          results in high stability and consistency.</p>
+            </li>
+            <li>
+              <p>High dynamic range by combining a low and a high frame. The
+          scanner takes two exposures per channel. The first one (<a href="ch03.html#doubleexposure" title="Figure 3.16. Low and high image used in the ARRISCAN">Figure 3.16</a> left hand side) captures the negative
+          densities up to 1.0 log D. The second one (<a href="ch03.html#doubleexposure" title="Figure 3.16. Low and high image used in the ARRISCAN">Figure 3.16</a> right hand side) is done with 10 times
+          more light and captures the densities above 1.0.</p>
+            </li>
+            <li>
+              <p>LED illumination. LED’s have a much longer durability than the
+          Xenon or HMI lamps used in other scanners. Also their color stays
+          constant during the entire life cycle. Another advantage is that the
+          LED illumination produces almost no heat in the film gate.</p>
+            </li>
+            <li>
+              <p>Oversampling. The final 2K or 4K image is produced from a 3K
+          respectively 6K scan to avoid aliasing.</p>
+            </li>
+            <li>
+              <p>High speed scanning with four frames per second in 2K (will be
+          released at IBC 2005).</p>
+            </li>
+          </ul>
+        </div>
+      <div class="sect1" lang="en" xml:lang="en"><div class="titlepage">
+          <div>
+            <div>
+              <h2 class="title" style="clear: both"><a id="id593896"></a>3.3. Summary</h2>
+            </div>
+          </div>
+        </div></div><div class="itemizedlist">
+          <ul type="disc">
+            <li>
+              <p>The widely used Cineon/DPX image file format is a linear
+          representation of negative densities and is therefore linear to log
+          scene luminance measured in log exposure or stops.</p>
+            </li>
+            <li>
+              <p>Image formats with a linear encoding of linear scene luminance
+          need a higher bit depth.</p>
+            </li>
+            <li>
+              <p>A scanner sees neither film densities nor scene luminance, it
+          sees film transmittance which has to be converted to a photographic
+          meaningful metric. Because of this conversion the internal bit depth
+          needs to be higher than the output bit depth.</p>
+            </li>
+            <li>
+              <p>A scanner should scan with a higher spatial resolution than
+          the output format to avoid aliasing.</p>
+            </li>
+          </ul>
+        </div>
+    </div>
+    <div class="copyright"><hr/>© 2005 Harald Brendel, Arnold &amp; Richter Cine Technik</div>
+    <div class="navfooter">
+      <hr/>
+      <table width="100%" summary="Navigation footer">
+        <tr>
+          <td width="40%" align="left"><a accesskey="p" href="ch02.html">Prev</a> </td>
+          <td width="20%" align="center"> </td>
+          <td width="40%" align="right"> <a accesskey="n" href="ch04.html">Next</a></td>
+        </tr>
+        <tr>
+          <td width="40%" align="left" valign="top"> </td>
+          <td width="20%" align="center">
+            <a accesskey="h" href="index.html">Table of Contents</a>
+          </td>
+          <td width="40%" align="right" valign="top"> </td>
+        </tr>
+      </table>
+    </div>
+  </body>
+</html>
+<!--
+     FILE ARCHIVED ON 22:25:04 Jun 18, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 07:33:15 May 27, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.505
+  exclusion.robots: 0.047
+  exclusion.robots.policy: 0.038
+  esindex: 0.012
+  cdx.remote: 9.514
+  LoadShardBlock: 96.876 (3)
+  PetaboxLoader3.datanode: 75.102 (4)
+  PetaboxLoader3.resolve: 149.851 (2)
+  load_resource: 148.129
+  nav: 0.127 (6)
+-->
